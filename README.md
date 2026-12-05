@@ -2,7 +2,8 @@
 
 Jenkins Declarative Pipeline example on Ubuntu covering repository checkout, workspace inspection, and Docker image build.
 
-<img width="2796" height="1426" alt="image" src="https://github.com/user-attachments/assets/6fdb2001-3c01-4adc-a98f-341dea5a43ed" />
+<img width="2880" height="1424" alt="image" src="https://github.com/user-attachments/assets/2bdcc865-9322-4740-9f83-cae3d1d8cf57" />
+
 
 
 ## Pipeline Stages
